@@ -1,0 +1,4 @@
+stage,seconds
+Centralised fit (all data on one machine),0.7737212181091309
+"Fed: clients (parallel, summed over rounds)",0.6513997419997395
+Fed: server merge + Cholesky (summed over rounds),0.014431891000640462

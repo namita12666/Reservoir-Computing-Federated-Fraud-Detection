@@ -1,0 +1,4 @@
+what is sent to the server,total MB,reduction vs raw states
+Raw reservoir states (centralised),72.4596,1.0
+"Raw scaled features (12-dim, centralised)",8.695152,8.333333333333334
+"Fed MDRS statistics (n, mean, M2)",0.72114,100.47924120143107

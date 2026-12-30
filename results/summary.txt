@@ -1,0 +1,9 @@
+
+SUMMARY
+- Data: 348,004 transactions, 2000 customers, 90 days, fraud rate 1.18%.
+- Split by time: train 49 d | calibration 14 d | test 27 d.
+- Federated vs centralised: max relative score difference 4.4e-14 (exact merge => equivalent model).
+- Test AUC: centralised 0.771 | federated 0.771 | local-only 0.771 | raw-feature 0.763 | IsoForest 0.741
+- Best AUC overall: Local-only MDRS (segment).
+- Active switches: rich_features=True, smoothing=mean/0, blend=True -> Personalised Fed-MDRS (lam=1.0) AUC 0.771.
+- Communication: 0.72 MB of statistics vs 72.5 MB raw states (100x less); no raw transactions leave a client.
