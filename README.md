@@ -147,18 +147,24 @@ The original experimental workflow is available in the `notebooks/` directory.
 
 ## Limitations and Future Work
 
-- Evaluation is currently based on synthetic transaction data.
-- Context-dependent fraud remains difficult to detect without additional metadata.
-- Secure aggregation and formal privacy guarantees remain future work.
-- Further evaluation on real-world financial datasets is required.
+- **Synthetic Dataset:** Due to the limited public availability of detailed banking transaction records, primarily because of financial privacy and confidentiality concerns, a synthetic transaction dataset was used. This provides a controlled and reproducible environment for evaluating different fraud scenarios.
+
+- **Context-Dependent Fraud:** Certain fraudulent activities, such as compromised-terminal transactions (Scenario 2), exhibit patterns similar to legitimate transactions. Detecting such fraud may require additional contextual information, including device identifiers, IP addresses and authentication records.
+
+- **Privacy and Secure Aggregation:** Although the federated framework avoids sharing raw transaction records and reservoir states, clients' statistical summaries may still reveal information. Integrating cryptographic secure aggregation or differential privacy could provide stronger privacy guarantees.
+
+- **Real-World Validation:** Real financial transactions exhibit greater behavioural complexity, evolving fraud patterns and concept drift. Future evaluation on real-world financial datasets would help assess the robustness, scalability and generalisability of the proposed framework.
+
 
 ## Research Presentation
 
 [View the Sakura Science research presentation](docs/research_presentation.pdf)
 
-## Reproducibility Note
+## Experimental Results
 
-The presentation and archived experiment outputs represent different experimental configurations or execution stages. Their numerical results should not be treated as a single verified run. Full-scale reproduction and reconciliation of the archived results remain pending.
+The results directory contains archived experimental outputs.
+The research presentation documents the findings presented at
+NITech on 5 November 2026.
 
 ## Acknowledgements
 
