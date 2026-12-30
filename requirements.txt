@@ -1,0 +1,9 @@
+# Core dependencies
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+
+# Optional: Reservoir Computing validation
+reservoirpy
